@@ -20,3 +20,7 @@ _TRASH_REVIEW/
 *.safetensors
 desktop.ini
 Thumbs.db
+@AutomationLog.txt
+active_profiles.json
+extension_snapshot.json
+
